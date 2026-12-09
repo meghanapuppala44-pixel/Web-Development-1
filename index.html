@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Alex Morgan's beginner web development portfolio."
+  >
+  <title>Alex Morgan | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Alex Morgan, home">
+      <span class="brand-mark">AM</span>
+      <span>Alex Morgan</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-link" href="#contact">Let's talk <span aria-hidden="true">&rarr;</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Available for internship opportunities</p>
+        <h1>Curious mind.<br><span>Creative coder.</span></h1>
+        <p class="hero-description">
+          Hi, I'm Alex, a beginner web developer who enjoys turning ideas into
+          friendly, accessible websites.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button-secondary" href="#about">A little about me</a>
+        </div>
+        <button class="hello-button" id="hello-button" type="button">Say hello</button>
+        <p class="greeting" id="greeting" aria-live="polite"></p>
+      </div>
+
+      <div class="code-card" aria-hidden="true">
+        <div class="code-card-bar">
+          <span></span><span></span><span></span>
+          <p>my-first-project.html</p>
+        </div>
+        <pre><code><span class="code-muted">&lt;!-- A little curiosity goes a long way --&gt;</span>
+<span class="code-purple">&lt;section</span> <span class="code-green">class</span>=<span class="code-yellow">"new-ideas"</span><span class="code-purple">&gt;</span>
+  <span class="code-purple">&lt;h1&gt;</span>Hello, world!<span class="code-purple">&lt;/h1&gt;</span>
+  <span class="code-purple">&lt;p&gt;</span>
+    Learning something
+    new every day.
+  <span class="code-purple">&lt;/p&gt;</span>
+<span class="code-purple">&lt;/section&gt;</span></code></pre>
+        <div class="code-card-note"><span aria-hidden="true">*</span> Made with patience and practice</div>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A bit about me</p>
+        <h2>Building my skills,<br>one project at a time.</h2>
+      </div>
+      <div class="about-copy">
+        <p>
+          I'm learning how thoughtful design and clean code can make the web
+          easier to use. I like experimenting, solving small problems, and
+          improving with every project.
+        </p>
+        <ul class="skill-list" aria-label="Skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="projects-heading">
+        <div>
+          <p class="eyebrow">Things I've made</p>
+          <h2>Learning by doing.</h2>
+        </div>
+        <p>Small projects, useful lessons, and lots of curiosity.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-card-lilac">
+          <span class="project-number">01 / FIRST STEPS</span>
+          <div class="project-art" aria-hidden="true">HTML + CSS</div>
+          <h3>Personal webpage</h3>
+          <p>A first look at headings, links, images, and page structure.</p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+        </article>
+
+        <article class="project-card project-card-peach">
+          <span class="project-number">02 / KEEP IT SIMPLE</span>
+          <div class="project-art" aria-hidden="true">TO DO</div>
+          <h3>Daily task list</h3>
+          <p>A simple layout concept for organizing everyday tasks.</p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+        </article>
+
+        <article class="project-card project-card-mint">
+          <span class="project-number">03 / IN PROGRESS</span>
+          <div class="project-art" aria-hidden="true">JS</div>
+          <h3>Weather card</h3>
+          <p>A practice project exploring cards, colors, and visual details.</p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </article>
+      </div>
+      <p class="project-note">These are starter project examples. Replace them with your own work as you build it.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <p class="eyebrow">Have a project in mind?</p>
+      <h2>Let's make something<br>good together.</h2>
+      <p>I'm always happy to connect, learn, and talk about web development.</p>
+      <a class="button button-light" href="mailto:hello@example.com">Get in touch <span aria-hidden="true">&rarr;</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed and built by Alex Morgan</p>
+    <p>&copy; <span id="current-year"></span> Alex Morgan</p>
+  </footer>
+</body>
+</html>
